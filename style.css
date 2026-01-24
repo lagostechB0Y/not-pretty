@@ -1,0 +1,195 @@
+/*
+Theme Name: Not Pretty
+Theme URI: http://lagostechboy.com/not-pretty
+Author: Abiodun Adeniji (LagosTechBoy)
+Author URI: http://lagostechboy.com
+Description: A minimal editorial and knowledge base WordPress theme focused on structure, clarity, and content.
+Version: 0.1.0 
+Text Domain: not-pretty
+License: GNU General Public License v2 or later
+*/
+
+/* Header styles */
+header {
+	background: #222;
+	color: #fff;
+	padding: 2rem 1rem 1rem 1rem;
+	text-align: center;
+	margin-bottom: 2rem;
+	border-radius: 0 0 12px 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+header h1 {
+	margin: 0 0 0.5rem 0;
+	font-size: 2.2rem;
+	font-weight: 800;
+	letter-spacing: -1px;
+	text-align: center;
+}
+header h1 a {
+	color: #fff;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+header h1 a:hover {
+	color: #ffd700;
+}
+header .site-description {
+	margin: 0 0 1rem 0;
+	font-size: 1.1rem;
+	color: #ffd700;
+	text-align: center;
+	font-weight: 400;
+}
+header nav {
+	margin-top: 1rem;
+}
+header nav ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	gap: 1.5rem;
+}
+header nav li {
+	display: inline-block;
+}
+header nav a {
+	color: #ffd700;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 1.1rem;
+	transition: color 0.2s;
+}
+header nav a:hover {
+	color: #fff;
+	text-decoration: underline;
+}
+
+/* Footer styles */
+footer {
+	text-align: center;
+	padding: 2rem 1rem 1rem 1rem;
+	color: #888;
+	font-size: 1rem;
+}
+/* Post meta styles */
+.post-meta {
+	font-size: 0.95rem;
+	color: #888;
+	margin-bottom: 0.5rem;
+	display: flex;
+	gap: 1.2rem;
+	align-items: center;
+}
+.post-meta .post-date {
+	font-weight: 500;
+}
+.post-meta .post-author {
+	font-style: italic;
+}
+
+/* Single post pagination */
+.post-pagination {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 2.5rem;
+	gap: 1rem;
+}
+.post-pagination .prev a,
+.post-pagination .next a {
+	background: #1a0dab;
+	color: #fff;
+	padding: 0.5em 1.2em;
+	border-radius: 4px;
+	text-decoration: none;
+	font-weight: 600;
+	transition: background 0.2s;
+}
+.post-pagination .prev a:hover,
+.post-pagination .next a:hover {
+	background: #0056b3;
+}
+/* Pagination styles */
+.pagination {
+	display: flex;
+	justify-content: center;
+	gap: 0.5rem;
+	margin: 2rem 0;
+	flex-wrap: wrap;
+}
+.pagination .page-numbers {
+	display: inline-block;
+	padding: 0.5em 1em;
+	background: #fff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	color: #1a0dab;
+	text-decoration: none;
+	margin: 0 2px;
+	transition: background 0.2s, color 0.2s;
+}
+.pagination .page-numbers.current,
+.pagination .page-numbers:hover {
+	background: #1a0dab;
+	color: #fff;
+	border-color: #1a0dab;
+}
+
+body {
+	max-width: 720px;
+	margin: 2rem auto;
+	font-family: system-ui, sans-serif;
+	line-height: 1.6;
+	background: #f9f9f9;
+	color: #222;
+}
+
+a {
+	text-decoration: none;
+	color: #1a0dab;
+	transition: color 0.2s;
+}
+a:hover {
+	color: #0056b3;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+article {
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+	padding: 2rem 1.5rem;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+article h2 {
+	margin: 0 0 0.5rem 0;
+	font-size: 1.5rem;
+	font-weight: 700;
+}
+
+article p {
+	margin: 0;
+	color: #444;
+}
+
+@media (max-width: 600px) {
+	body {
+		max-width: 100%;
+		margin: 0;
+		padding: 0 0.5rem;
+	}
+	article {
+		padding: 1rem 0.5rem;
+	}
+}
